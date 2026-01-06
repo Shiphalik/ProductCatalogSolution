@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="SqlScripts.sql" />
+  </Folder>
+  <Project Path="ProductCatalog.BAL/ProductCatalog.BAL.csproj" />
+  <Project Path="ProductCatalog.DAL/ProductCatalog.DAL.csproj" />
+  <Project Path="ProductCatalogSolution/ProductCatalog.UI.csproj" />
+</Solution>
